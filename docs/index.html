@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAREYA — Gizlilik Politikası &amp; Kullanım Koşulları | Privacy Policy &amp; Terms</title>
+  <meta name="description" content="KAREYA (HumanisticApps) Gizlilik Politikası, KVKK/GDPR Aydınlatma Metni, Veri Silme Talebi ve Kullanım Koşulları.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-soft: #f3ede4;
+      --ink: #231e19;
+      --ink-muted: #5d5349;
+      --accent: #8c5a3c;
+      --accent-soft: #efe2d5;
+      --border: #e5dacb;
+      --warn-bg: #fff6ed;
+      --warn-border: #e7bfa0;
+      --warn-ink: #6a3d1f;
+      --radius: 16px;
+      --shadow: 0 8px 28px rgba(35, 30, 25, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 247, 242, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      letter-spacing: 0.14em;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 30px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.65rem, 3.2vw, 2.2rem);
+      line-height: 1.25;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .meta-item {
+      background: var(--surface-soft);
+      padding: 10px 13px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .toc a {
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 999px;
+    }
+
+    .toc a:hover {
+      background: var(--accent-soft);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-bottom: 16px;
+      box-shadow: 0 3px 12px rgba(35, 30, 25, 0.03);
+    }
+
+    .card.highlight {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+    }
+
+    .card.highlight h2 { color: var(--warn-ink); }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.26rem;
+      margin: 0 0 12px;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      font-size: 0.98rem;
+      margin: 16px 0 6px;
+      color: var(--ink);
+    }
+
+    p { margin: 0 0 10px; font-size: 0.95rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 6px 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; font-size: 0.94rem; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85em;
+      background: var(--surface-soft);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--ink);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 4px;
+      font-size: 0.88rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-soft);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    a { color: var(--accent); }
+
+    .hidden { display: none !important; }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      padding: 20px 12px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .disclaimer-note {
+      margin-top: 10px;
+      font-size: 0.78rem;
+      opacity: 0.9;
+    }
+
+    @media (max-width: 640px) {
+      .hero, .card { padding: 20px 18px; }
+      table { display: block; overflow-x: auto; }
+    }
+
+    @media print {
+      .topbar { position: static; }
+      .lang-toggle, .toc { display: none; }
+      body { background: #fff; }
+      .hero, .card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-name">KAREYA</span>
+        <span class="brand-sub">by HumanisticApps</span>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button id="btn-tr" class="lang-btn active" type="button" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== TURKISH VERSION ==================== -->
+    <article id="content-tr" lang="tr">
+      <section class="hero">
+        <span class="eyebrow">Yasal Bilgilendirme · Sürüm 2026-v1.1</span>
+        <h1>Gizlilik Politikası, KVKK/GDPR Aydınlatma Metni ve Kullanım Koşulları</h1>
+        <p>
+          Bu sayfa, <strong>HumanisticApps</strong> tarafından geliştirilen ve işletilen <strong>KAREYA</strong> mobil uygulamasını
+          (paket adı: <code>com.aistudio.kareya.xrtmql</code>) kullandığınızda kişisel verilerinizin ve görsellerinizin nasıl işlendiğini,
+          saklandığını, korunduğunu, silindiğini ve kullanım şartlarını şeffaf biçimde açıklamaktadır.
+        </p>
+        <div class="meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Geliştirici / Veri Sorumlusu</span>
+            <strong>HumanisticApps</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">İletişim E-postası</span>
+            <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Paket Kimliği</span>
+            <code>com.aistudio.kareya.xrtmql</code>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Yürürlük / Güncelleme</span>
+            <strong>29 Aralık 2026</strong>
+          </div>
+        </div>
+      </section>
+
+      <nav class="toc" aria-label="İçindekiler">
+        <a href="#tr-modes">Çalışma Modları</a>
+        <a href="#tr-data">Toplanan Veriler</a>
+        <a href="#tr-ai">Bulut AI &amp; Eğitim</a>
+        <a href="#tr-kvkk">KVKK / GDPR / ABD</a>
+        <a href="#tr-liability">Sorumluluk &amp; Tazminat</a>
+        <a href="#tr-billing">Ödeme &amp; İade</a>
+        <a href="#tr-permissions">İzinler</a>
+        <a href="#tr-deletion">Veri Silme</a>
+        <a href="#tr-terms">Kullanım Koşulları</a>
+      </nav>
+
+      <section id="tr-modes" class="card">
+        <h2>1. İki Modlu Mimari ve Fotoğrafların İşlenmesi</h2>
+        <p>KAREYA, kullanıcı kontrolü ve gizliliği önceliklendiren iki ayrı çalışma modu sunar:</p>
+        <ul>
+          <li><strong>Öğretici POC Modu (Yerel &amp; Ücretsiz):</strong> Seçtiğiniz referans fotoğraflar yalnızca cihazınızın belleğinde yerel şablonlarla işlenir. Hiçbir fotoğraf sunucularımıza veya üçüncü taraf yapay zekâ servislerine yüklenmez. Bu modda hesap girişi veya ödeme gerekmez.</li>
+          <li><strong>Canlı AI Modu (Google Gemini Cloud AI):</strong> Kullanıcı kendi açık rızasıyla Canlı AI modunu seçip görsel üretimini başlattığında, seçilen referans fotoğraflar yalnızca talep edilen 1K önizleme ve (satın alma sonrası) 2K baskı kalitesindeki konsept görselleri üretmek amacıyla Google Cloud / Firebase AI Logic altyapısına geçici olarak aktarılır.</li>
+        </ul>
+        <p><strong>Sunucularımızda Fotoğraf Arşivleme Yoktur:</strong> HumanisticApps, yüklediğiniz referans fotoğrafları veya üretilen stüdyo çıktılarınızı kendi veritabanlarında veya bulut depolama alanlarında arşivlemez, satmaz, kiralamaz veya üçüncü kişilerle paylaşmaz. Üretilen albümleriniz yalnızca kendi cihazınızda yerel olarak saklanır.</p>
+      </section>
+
+      <section id="tr-data" class="card">
+        <h2>2. İşlenen Veri Kategorileri ve Amaçları</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Veri Türü</th>
+              <th>Nerede İşlenir / Saklanır?</th>
+              <th>Amaç</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Referans fotoğraflar &amp; metin istemi (prompt)</td>
+              <td>POC: Yalnızca cihaz içi.<br>Canlı AI: Üretim anında geçici olarak Firebase AI Logic (Google Cloud).</td>
+              <td>Kullanıcının talep ettiği stüdyo konsept görsellerini oluşturmak.</td>
+            </tr>
+            <tr>
+              <td>Üretilen albümler &amp; baskı dosyaları</td>
+              <td>Yalnızca kullanıcının cihazındaki yerel depolama alanı (ve kullanıcı isterse cihaz galerisi).</td>
+              <td>Seçili baskı profilinde görüntüleme, saklama ve galeriye aktarma.</td>
+            </tr>
+            <tr>
+              <td>Google Hesap Bilgileri (UID, ad, e-posta)</td>
+              <td>Firebase Authentication (yalnızca Canlı AI modunda Google ile giriş yapıldığında).</td>
+              <td>Kimlik doğrulama ve açık rıza kayıtlarının kullanıcı hesabıyla ilişkilendirilmesi.</td>
+            </tr>
+            <tr>
+              <td>Fotoğrafsız Açık Rıza Denetim Kaydı</td>
+              <td>POC: Yalnızca cihaz içi Room veritabanı.<br>Canlı AI: Google Cloud Firestore (salt eklenebilir/değiştirilemez).</td>
+              <td>KVKK/GDPR ispat yükümlülüğü (politika sürümü, dil, onay kutucukları, SHA-256 metin özeti, UTC offset ve IANA saat dilimi kimliği; <strong>fotoğraf içermez</strong>).</td>
+            </tr>
+            <tr>
+              <td>Satın Alma Durumu / İşlem Kimliği</td>
+              <td>Google Play Faturalandırma (<code>billing-ktx</code>). Kart bilgileriniz bize hiç iletilmez.</td>
+              <td>Seçilen baskı profili paketinin doğrulanması ve tüketilebilir ürünün teslimi.</td>
+            </tr>
+            <tr>
+              <td>Güvenlik / Uygulama Bütünlüğü Verileri</td>
+              <td>Firebase App Check (Google).</td>
+              <td>Bot, yetkisiz erişim ve kötüye kullanımı önlemek.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="tr-ai" class="card">
+        <h2>3. Yapay Zekâ Sağlayıcısı, Eğitim Politikası ve Yurt Dışı Aktarım</h2>
+        <p>
+          Canlı AI modunda görsel sentezi, Google LLC tarafından sağlanan <strong>Firebase AI Logic</strong> ve ücretli katman (Google Cloud / Blaze)
+          kapsamındaki Gemini görsel modelleri aracılığıyla gerçekleştirilir.
+        </p>
+        <ul>
+          <li><strong>Model Eğitimi Yapılmaz:</strong> Ücretli Google Cloud / Gemini API (Blaze) kullanım koşulları uyarınca, gönderdiğiniz referans fotoğraflar ve metin istemleri <strong>Google’ın temel yapay zekâ modellerini eğitmek için kullanılmaz</strong>.</li>
+          <li><strong>Geçici Güvenlik ve Hata Kaydı:</strong> Google, kötüye kullanımın önlenmesi, yasal uyum ve hizmet güvenliği amacıyla gönderilen verileri kendi bağımsız politikaları çerçevesinde çok kısa süreliğine geçici olarak işleyebilir.</li>
+          <li><strong>Biyometrik Tanımlama Yapılmaz:</strong> HumanisticApps ve KAREYA; yüz tanıma, biyometrik kimlik doğrulama, biyometrik profil oluşturma veya biyometrik şablon (faceprint/template) çıkarıp saklama faaliyeti <strong>kesinlikle yürütmez</strong>.</li>
+          <li><strong>Üçüncü Taraf Hizmetler:</strong> Uygulama reklam SDK’sı, veri aracısı veya çapraz uygulama takipçisi içermez. Google Play Services ve Firebase gizlilik politikalarına <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a> adresinden ulaşabilirsiniz.</li>
+        </ul>
+      </section>
+
+      <section id="tr-kvkk" class="card">
+        <h2>4. KVKK, GDPR ve ABD Gizlilik Yasaları Kapsamında Haklarınız</h2>
+        <h3>4.1. 6698 Sayılı KVKK (Türkiye)</h3>
+        <p>
+          Kişisel verileriniz; Kanun’un 5. ve 6. maddeleri kapsamında <strong>açık rızanıza</strong>, sözleşmenin kurulması/ifasına ve hukuki yükümlülüklerin
+          yerine getirilmesine dayanılarak işlenir. Canlı AI modundaki görsel üretiminin doğası gereği, fotoğraflarınız yurt dışında bulunan Google Cloud
+          sunucularına <strong>KVKK m. 9 kapsamında verdiğiniz açık rıza</strong> ile yalnızca işlem süresince geçici olarak aktarılır.
+        </p>
+        <p>
+          KVKK m. 11 uyarınca verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini, silinmesini/yok edilmesini isteme ve
+          itiraz etme haklarınızı <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a> adresine iletebilirsiniz.
+        </p>
+        <h3>4.2. GDPR (AB / AEA / Birleşik Krallık)</h3>
+        <p>
+          GDPR m. 6(1)(a) (açık rıza), m. 6(1)(b) (hizmetin ifası) ve m. 6(1)(c) (yasal yükümlülük) hukuki sebeplerine dayanılır. Uluslararası veri
+          aktarımlarında Google Cloud’un Standart Sözleşme Maddeleri (SCC) ve geçerli yeterlilik mekanizmaları esas alınır. Erişim, düzeltme, silme,
+          taşınabilirlik, işleme kısıtlama, rızayı geri çekme ve yetkili veri koruma kurumuna şikâyet haklarınız saklıdır.
+        </p>
+        <h3>4.3. ABD Eyalet Gizlilik Yasaları (CCPA/CPRA, VCDPA, BIPA Bildirimi)</h3>
+        <p>
+          HumanisticApps kişisel verilerinizi <strong>satmaz</strong> ve çapraz bağlamsal davranışsal reklamcılık amacıyla paylaşmaz. Kaliforniya ve diğer
+          ABD eyalet yasaları kapsamındaki erişim, silme ve ayrımcılığa uğramama haklarınız için bize e-posta yoluyla ulaşabilirsiniz. Biyometrik gizlilik
+          yasaları (ör. Illinois BIPA) kapsamında uygulama hiçbir kalıcı biyometrik tanımlayıcı veya yüz şablonu oluşturmaz ve saklamaz.
+        </p>
+      </section>
+
+      <section id="tr-liability" class="card highlight">
+        <h2>5. 18+ Şartı, Üçüncü Kişi / Bebek-Çocuk Fotoğrafları ve Kullanıcı Sorumluluğu (Önemli)</h2>
+        <p><strong>KAREYA yalnızca 18 yaş ve üzeri yetişkinlerin kullanımı içindir.</strong> 18 yaşından küçüklerin uygulamaya hesap oluşturması veya doğrudan veri yüklemesi yasaktır.</p>
+        <ul>
+          <li><strong>Üçüncü Kişi ve Veli/Vasi İzni Beyanı:</strong> Yüklediğiniz fotoğraflarda size ait olmayan başka bir yetişkinin yer alması hâlinde ilgili kişinin açık ve geçerli iznine; 18 yaşından küçük bebek veya çocukların yer alması hâlinde ise yasal <strong>veli veya vasisi</strong> olduğunuza veya veli/vasinin yazılı açık onayını aldığınıza ilişkin kesin beyan ve taahhütte bulunursunuz.</li>
+          <li><strong>Yasaklı İçerikler:</strong> Aşağıdaki amaçlarla fotoğraf yüklemek veya görsel üretmek kesinlikle yasaktır:
+            <ul>
+              <li>Rızasız özel/mahrem görüntüler (non-consensual intimate imagery), müstehcen veya cinsel içerikler,</li>
+              <li>Çocukların cinsel istismarı veya kötüye kullanımı (CSAM/CSAE) ile bağlantılı herhangi bir materyal,</li>
+              <li>Kişilik haklarını, telif/marka haklarını veya gizliliği ihlal eden görseller,</li>
+              <li>Sahtecilik, kimliğe bürünme (deepfake), hakaret, nefret söylemi, şiddet veya yanıltıcı resmi belge üretimi.</li>
+            </ul>
+          </li>
+          <li><strong>Münhasır Sorumluluk ve Tazminat (Ari Tutma):</strong> Yüklediğiniz her fotoğrafın hukuka uygunluğundan, üçüncü kişi ve çocuk/veli rızalarının alınmış olmasından ve üretilen görsellerin kullanımından doğabilecek her türlü <strong>hukuki, cezai, idari ve mali sorumluluk münhasıran kullanıcıya aittir</strong>. Yürürlükteki emredici hukuk kurallarının izin verdiği azami ölçüde kullanıcı; <strong>HumanisticApps</strong>’i, geliştiricisini ve işletmecisini, yüklediği içerikler veya işbu koşulların ihlali nedeniyle üçüncü kişilerden veya kamu kurumlarından gelebilecek her türlü dava, talep, tazminat, para cezası ve makul avukatlık giderinden <strong>tamamen ari tutmayı ve tazmin etmeyi</strong> kabul eder.</li>
+        </ul>
+      </section>
+
+      <section id="tr-billing" class="card">
+        <h2>6. Google Play Faturalandırma, Fiyatlandırma ve İadeler</h2>
+        <p>
+          Öğretici POC modu tamamen ücretsizdir ve herhangi bir ödeme alınmaz. Canlı AI modundaki baskı profili paketleri
+          (<code>kareya_print_10x15</code>, <code>kareya_print_13x18</code>, <code>kareya_print_20x30</code>, <code>kareya_digital_4k</code>)
+          yalnızca <strong>Google Play Faturalandırma (Play Billing Library v9.2.1)</strong> üzerinden tek seferlik tüketilebilir ürün (INAPP) olarak sunulur.
+        </p>
+        <ul>
+          <li>Kredi kartı, banka hesabı veya fatura adresiniz gibi finansal bilgiler Google tarafından işlenir; <strong>HumanisticApps bu bilgilere erişmez ve saklamaz</strong>.</li>
+          <li>Güncel yerel fiyatlar ve geçerli vergiler/KDV, satın alma onayı öncesinde Google Play ödeme penceresinde açıkça gösterilir.</li>
+          <li>İptal, itiraz ve iade talepleri Google Play’in resmi iade politikalarına tabidir (zorunlu tüketici hakları saklıdır). Dijital görsel üretimi ödeme onayıyla anında başladığı için, başarıyla teslim edilen kişiye özel dijital çıktılar bakımından cayma hakkı istisnaları uygulanabilir.</li>
+        </ul>
+      </section>
+
+      <section id="tr-permissions" class="card">
+        <h2>7. Android İzinleri ve Arka Plan Servisi</h2>
+        <ul>
+          <li><strong>Fotoğraf Seçimi (Zero-Permission Android Photo Picker):</strong> Uygulama geniş galeri/depolama izinleri (<code>READ_MEDIA_IMAGES</code> vb.) istemez. Yalnızca dokunarak seçtiğiniz fotoğraflara tek seferlik erişir.</li>
+          <li><code>INTERNET</code>: Canlı Gemini AI sentezi, Google ile giriş, Firestore rıza günlüğü ve Google Play ödeme işlemleri için.</li>
+          <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_DATA_SYNC</code>: Kullanıcı bir görsel üretimi başlattığında başka bir uygulamaya geçse bile üretimin kesintisiz tamamlanması için.</li>
+          <li><code>POST_NOTIFICATIONS</code> (isteğe bağlı, Android 13+): Arka plandaki görsel üretiminin ilerleme bildirimini göstermek için.</li>
+          <li><code>com.android.vending.BILLING</code>: Google Play uygulama içi satın alma işlemleri için.</li>
+        </ul>
+      </section>
+
+      <section id="tr-deletion" class="card">
+        <h2>8. Veri Saklama Süresi ve Kalıcı Veri / Hesap Silme Talimatları</h2>
+        <p>Albümleriniz ve yerel master dosyalarınız siz silene veya uygulamayı kaldırana kadar yalnızca cihazınızda tutulur. Verilerinizi iki şekilde kalıcı olarak silebilirsiniz:</p>
+        <ul>
+          <li><strong>Uygulama İçinden (Anında):</strong> <em>KAREYA → Ayarlar → Verilerimi Sil → Tüm Verilerimi Sil</em> adımlarını izleyerek cihazınızdaki tüm indirilen albümleri, yerel master dosyaları ve geçici önbelleği iki aşamalı onayla kalıcı olarak silebilirsiniz.</li>
+          <li><strong>E-posta ile Hesap &amp; Bulut Kayıt Silme Talebi:</strong> <a href="mailto:oyuncu.dunyasi.oyun@gmail.com?subject=KAREYA%20Veri%20Silme%20Talebi">oyuncu.dunyasi.oyun@gmail.com</a> adresine <code>KAREYA Veri Silme Talebi</code> konu başlığıyla ve giriş yaptığınız Google hesabınızla bir e-posta gönderebilirsiniz. Talebiniz yasal süreler içinde (en geç 30 gün) sonuçlandırılır.</li>
+        </ul>
+        <p><strong>Yasal İspat Kaydı İstisnası:</strong> Fotoğraf içermeyen minimum açık rıza/geri çekme denetim kayıtları (politika sürümü, SHA-256 metin özeti, UTC zaman damgası ve saat dilimi bilgisi), yalnızca olası hukuki uyuşmazlıklarda ispat yükümlülüğünü ve yasal yükümlülükleri yerine getirmek amacıyla zamanaşımı süresince saklanabilir.</p>
+      </section>
+
+      <section id="tr-terms" class="card">
+        <h2>9. Yapay Zekâ Çıktı Uyarıları, Sorumluluk Sınırı ve Genel Hükümler</h2>
+        <ul>
+          <li><strong>Yapay Zekâ Doğası ve Garanti Feragati:</strong> Üretilen görseller sanatsal yapay zekâ yorumlarıdır. Yüz benzerliği, ışık, renk, anatomi veya baskı sonucunda %100 kusursuzluk garanti edilmez. Üretilen görseller pasaport, kimlik, vize veya resmi belge amaçlı kullanılamaz.</li>
+          <li><strong>“Olduğu Gibi” Hizmet &amp; Üçüncü Taraf Kesintileri:</strong> Uygulama “olduğu gibi” ve “mevcut olduğu ölçüde” sunulur. Google Cloud, Firebase, Google Play, internet altyapısı veya mücbir sebepler kaynaklı kesinti, kota sınırı veya gecikmelerden geliştirici sorumlu tutulamaz.</li>
+          <li><strong>Sorumluluğun Sınırlandırılması:</strong> Emredici hukuk kurallarının izin verdiği azami ölçüde HumanisticApps; dolaylı, arızi, özel zararlardan veya veri/kâr kaybından sorumlu tutulamaz. Toplam mali sorumluluk, uyuşmazlığa konu ilgili işlem için kullanıcının fiilen ödediği tutarla sınırlıdır.</li>
+          <li><strong>Fikri Mülkiyet:</strong> KAREYA markası, arayüzü, yazılımı ve özgün şablonları HumanisticApps’e aittir. Yüklediğiniz fotoğrafların mülkiyeti size aittir; uygulamayı yalnızca talep ettiğiniz görsel işlemini gerçekleştirmek üzere sınırlı ve geçici bir lisansla yetkilendirirsiniz.</li>
+          <li><strong>Politika Güncellemeleri:</strong> Bu metin mevzuat veya ürün değişikliklerine göre güncellenebilir. Güncel sürüm her zaman bu sayfada ve uygulama içi sürüm numarasında yayınlanır.</li>
+          <li><strong>Bölünebilirlik ve Uygulanacak Hukuk:</strong> Bu metnin herhangi bir hükmünün geçersiz sayılması diğer hükümlerin geçerliliğini etkilemez. Kullanıcının ikamet ülkesindeki zorunlu tüketici koruma hükümleri saklı kalmak kaydıyla, işbu koşullar Türkiye Cumhuriyeti kanunlarına tabidir.</li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- ==================== ENGLISH VERSION ==================== -->
+    <article id="content-en" lang="en" class="hidden">
+      <section class="hero">
+        <span class="eyebrow">Legal Notice · Version 2026-v1.1</span>
+        <h1>Privacy Policy, GDPR/KVKK/US Disclosures &amp; Terms of Use</h1>
+        <p>
+          This page transparently explains how <strong>HumanisticApps</strong> collects, processes, protects, and deletes personal data
+          and images when you use the <strong>KAREYA</strong> mobile application (package name: <code>com.aistudio.kareya.xrtmql</code>),
+          along with the binding Terms of Use.
+        </p>
+        <div class="meta-grid">
+          <div class="meta-item">
+            <span class="meta-label">Developer / Controller</span>
+            <strong>HumanisticApps</strong>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Contact Email</span>
+            <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Package ID</span>
+            <code>com.aistudio.kareya.xrtmql</code>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Effective / Updated</span>
+            <strong>December 29, 2026</strong>
+          </div>
+        </div>
+      </section>
+
+      <nav class="toc" aria-label="Contents">
+        <a href="#en-modes">App Modes</a>
+        <a href="#en-data">Data Collected</a>
+        <a href="#en-ai">Cloud AI &amp; Training</a>
+        <a href="#en-rights">GDPR / KVKK / US</a>
+        <a href="#en-liability">Liability &amp; Indemnity</a>
+        <a href="#en-billing">Billing &amp; Refunds</a>
+        <a href="#en-permissions">Permissions</a>
+        <a href="#en-deletion">Data Deletion</a>
+        <a href="#en-terms">Terms of Use</a>
+      </nav>
+
+      <section id="en-modes" class="card">
+        <h2>1. Dual-Mode Architecture &amp; How Photos Are Handled</h2>
+        <p>KAREYA provides two distinct operating modes designed around user control and privacy:</p>
+        <ul>
+          <li><strong>Tutorial POC Mode (Local &amp; Free):</strong> Reference photos you choose are processed strictly on your device using local studio templates. No photos are uploaded to our servers or third-party AI services. No sign-in or payment is required.</li>
+          <li><strong>Live AI Mode (Google Gemini Cloud AI):</strong> Only after you grant explicit consent and tap generate, your selected reference photos are temporarily transmitted to Google Cloud / Firebase AI Logic strictly to synthesize your requested 1K previews and (after purchase) 2K print-ready masters.</li>
+        </ul>
+        <p><strong>Zero Photo Archival on Our Servers:</strong> HumanisticApps does not store, archive, sell, rent, or redistribute your uploaded reference photos or generated studio images on developer servers. Downloaded albums remain strictly on your device.</p>
+      </section>
+
+      <section id="en-data" class="card">
+        <h2>2. Data Categories &amp; Purposes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Where Processed / Stored</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Reference photos &amp; concept prompt</td>
+              <td>POC: On-device only.<br>Live AI: Transiently sent to Firebase AI Logic (Google Cloud) during generation.</td>
+              <td>Synthesizing the studio concept images requested by the user.</td>
+            </tr>
+            <tr>
+              <td>Generated albums &amp; print exports</td>
+              <td>On-device local storage only (and device Gallery if exported by user).</td>
+              <td>Viewing, storing, and exporting images in selected print profiles.</td>
+            </tr>
+            <tr>
+              <td>Google Account info (UID, display name, email)</td>
+              <td>Firebase Authentication (only when signing in for Live AI mode).</td>
+              <td>Authenticating the user and associating consent records with the account.</td>
+            </tr>
+            <tr>
+              <td>Photo-Free Consent Audit Log</td>
+              <td>POC: On-device Room database.<br>Live AI: Cloud Firestore (append-only / immutable).</td>
+              <td>Legal compliance proof (policy version, locale, consent flags, SHA-256 hash of legal text, UTC offset, and IANA timezone ID; <strong>contains zero photos</strong>).</td>
+            </tr>
+            <tr>
+              <td>Purchase status / Order ID</td>
+              <td>Google Play Billing (<code>billing-ktx</code>). Card details are never sent to us.</td>
+              <td>Verifying and delivering consumable print-profile packs.</td>
+            </tr>
+            <tr>
+              <td>Security / Integrity signals</td>
+              <td>Firebase App Check (Google).</td>
+              <td>Preventing abuse, bots, and unauthorized API access.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="en-ai" class="card">
+        <h2>3. Cloud AI Provider, Non-Training Policy &amp; Cross-Border Transfers</h2>
+        <p>
+          In Live AI mode, image generation is powered by <strong>Firebase AI Logic</strong> and paid-tier Gemini image models
+          operated by Google LLC under Google Cloud (Blaze) billing terms.
+        </p>
+        <ul>
+          <li><strong>No Model Training:</strong> Under paid-tier Google Cloud / Gemini API terms, your submitted reference photos and prompts are <strong>not used by Google to train its foundational AI models</strong>.</li>
+          <li><strong>Short-Term Operational / Safety Logging:</strong> Google may temporarily retain limited data for short-term abuse monitoring, safety enforcement, and debugging under its independent policies.</li>
+          <li><strong>No Biometric Identification:</strong> Neither HumanisticApps nor KAREYA performs facial recognition, biometric identification, profiling, or extracts/stores persistent biometric templates or faceprints.</li>
+          <li><strong>No Ad SDKs or Data Brokers:</strong> KAREYA contains zero advertising SDKs and zero cross-app trackers. Review Google’s privacy policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</li>
+        </ul>
+      </section>
+
+      <section id="en-rights" class="card">
+        <h2>4. Your Rights under GDPR, KVKK &amp; US Privacy Laws</h2>
+        <h3>4.1. GDPR (EU / EEA / UK)</h3>
+        <p>
+          We rely on explicit consent (Art. 6(1)(a)), contractual necessity to deliver requested outputs (Art. 6(1)(b)), and legal obligation
+          to preserve consent logs (Art. 6(1)(c)). Cross-border transfers to Google Cloud rely on Standard Contractual Clauses (SCCs) and applicable
+          transfer frameworks. You have rights to access, rectify, erase, restrict, object, port data, withdraw consent, and lodge a complaint with a supervisory authority.
+        </p>
+        <h3>4.2. Turkish Data Protection Law (KVKK Law No. 6698)</h3>
+        <p>
+          Processing is grounded in Articles 5, 6, and explicit consent under Article 9 for temporary cross-border transmission to Google Cloud servers
+          in Live AI mode. You may exercise your Article 11 rights by emailing <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a>.
+        </p>
+        <h3>4.3. US State Privacy &amp; Biometric Laws (CCPA/CPRA, VCDPA, BIPA Notice)</h3>
+        <p>
+          HumanisticApps does <strong>not sell</strong> or share personal information for cross-context behavioral advertising.
+          Residents of California and other US states may request access or deletion via email without discrimination.
+          Regarding biometric privacy laws (including Illinois BIPA), KAREYA creates, collects, and stores <strong>no biometric identifiers or biometric information</strong>.
+        </p>
+      </section>
+
+      <section id="en-liability" class="card highlight">
+        <h2>5. 18+ Requirement, Third-Party / Minor Photos &amp; Indemnification (Important)</h2>
+        <p><strong>KAREYA is intended exclusively for adults aged 18 and older.</strong> Minors under 18 may not create accounts or upload personal images directly.</p>
+        <ul>
+          <li><strong>Third-Party &amp; Parental/Guardian Warranty:</strong> Whenever uploaded photos depict other individuals, you represent and warrant that you hold their explicit permission. Whenever photos depict babies or minors under 18, you represent and warrant that you are their legal <strong>parent or guardian</strong> or hold written authorization from their legal parent/guardian.</li>
+          <li><strong>Strictly Prohibited Uses:</strong> You must never upload photos or generate outputs involving:
+            <ul>
+              <li>Non-consensual intimate imagery, sexually explicit, or pornographic content,</li>
+              <li>Child sexual abuse or exploitation material (CSAM/CSAE),</li>
+              <li>Copyright, trademark, privacy, or personality rights infringement,</li>
+              <li>Deepfakes, impersonation, fraud, harassment, hate speech, violence, or deceptive official IDs.</li>
+            </ul>
+          </li>
+          <li><strong>Sole User Responsibility &amp; Indemnification:</strong> All civil, criminal, regulatory, and financial liability arising from your uploaded images, missing third-party or guardian permissions, or downstream use of generated images rests <strong>solely and exclusively with you</strong>. To the maximum extent permitted by applicable law, you agree to defend, indemnify, and hold harmless <strong>HumanisticApps</strong>, its developer, and its affiliates from any claims, lawsuits, damages, fines, losses, or reasonable legal fees resulting from your uploads or breach of these Terms.</li>
+        </ul>
+      </section>
+
+      <section id="en-billing" class="card">
+        <h2>6. Google Play Billing, Pricing &amp; Refunds</h2>
+        <p>
+          Tutorial POC mode is completely free with zero charges. In Live AI mode, print-profile packs
+          (<code>kareya_print_10x15</code>, <code>kareya_print_13x18</code>, <code>kareya_print_20x30</code>, <code>kareya_digital_4k</code>)
+          are sold exclusively as one-time consumable in-app products (INAPP) through <strong>Google Play Billing (v9.2.1)</strong>.
+        </p>
+        <ul>
+          <li>Credit card, bank account, and payment details are processed solely by Google; <strong>HumanisticApps never receives or stores them</strong>.</li>
+          <li>Local prices and applicable taxes/VAT are displayed in the Google Play checkout sheet before confirmation.</li>
+          <li>Refunds and billing disputes are governed by Google Play’s refund policies and mandatory local consumer laws. Because personalized digital synthesis begins immediately upon confirmation, statutory digital-content withdrawal exceptions may apply once delivered.</li>
+        </ul>
+      </section>
+
+      <section id="en-permissions" class="card">
+        <h2>7. Android Permissions &amp; Foreground Service Disclosure</h2>
+        <ul>
+          <li><strong>Android Photo Picker (Zero Broad Storage Permissions):</strong> KAREYA does not request <code>READ_MEDIA_IMAGES</code> or broad storage permissions; it only receives one-time access to photos you explicitly pick.</li>
+          <li><code>INTERNET</code>: Used for Live Gemini AI synthesis, Google Sign-In, Firestore consent logs, and Google Play Billing.</li>
+          <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_DATA_SYNC</code>: Strictly used so user-initiated image generation finishes reliably if the user switches apps.</li>
+          <li><code>POST_NOTIFICATIONS</code> (optional, Android 13+): Displays progress notifications for active background generation.</li>
+          <li><code>com.android.vending.BILLING</code>: Processes Google Play in-app purchases.</li>
+        </ul>
+      </section>
+
+      <section id="en-deletion" class="card">
+        <h2>8. Data Retention &amp; Permanent Data / Account Deletion Instructions</h2>
+        <p>Your albums and local master files stay strictly on your device until deleted or uninstalled. You may permanently delete your data at any time:</p>
+        <ul>
+          <li><strong>In-App Deletion (Immediate):</strong> Open <em>KAREYA → Settings → Delete My Data → Delete All My Data</em> to permanently wipe all downloaded albums, local master files, and temporary caches via two-step confirmation.</li>
+          <li><strong>Email Request for Cloud Record / Account Deletion:</strong> Email <a href="mailto:oyuncu.dunyasi.oyun@gmail.com?subject=KAREYA%20Data%20Deletion%20Request">oyuncu.dunyasi.oyun@gmail.com</a> with the subject <code>KAREYA Data Deletion Request</code> from your signed-in Google account. Requests are processed within applicable statutory deadlines (up to 30 days).</li>
+        </ul>
+        <p><strong>Statutory Proof Exception:</strong> Minimal photo-free consent/withdrawal audit summaries (policy version, SHA-256 text digest, UTC timestamp, and timezone ID) may be retained solely to satisfy legal burden-of-proof and compliance obligations.</p>
+      </section>
+
+      <section id="en-terms" class="card">
+        <h2>9. AI Output Disclaimers, Limitation of Liability &amp; General Terms</h2>
+        <ul>
+          <li><strong>AI Output Disclaimer:</strong> Outputs are artistic AI-generated interpretations. Exact likeness, lighting, anatomy, or print perfection is not guaranteed. Images must not be used for passports, visas, government IDs, or official identification documents.</li>
+          <li><strong>“As Is” Service &amp; Force Majeure:</strong> The app is provided “as is” and “as available.” Developer is not liable for outages, rate limits, delays, or failures caused by Google Cloud, Firebase, Google Play, networks, or force majeure events.</li>
+          <li><strong>Limitation of Liability:</strong> To the maximum extent permitted by mandatory law, HumanisticApps shall not be liable for indirect, incidental, consequential, or punitive damages, or loss of data/profits. Total aggregate liability shall not exceed the amount actually paid by you for the affected transaction.</li>
+          <li><strong>Intellectual Property:</strong> KAREYA branding, code, UI, and studio templates belong to HumanisticApps. You retain ownership of your original photos and grant us a limited, temporary license strictly to process them for your request.</li>
+          <li><strong>Changes to This Policy:</strong> We may update this document to reflect legal or product changes. The latest version and effective date are always published here.</li>
+          <li><strong>Severability &amp; Governing Law:</strong> If any provision is held invalid, the remaining provisions remain in full force. Subject to mandatory consumer protection laws in your jurisdiction, these terms are governed by the laws of the Republic of Türkiye.</li>
+        </ul>
+      </section>
+    </article>
+
+    <footer>
+      <div>© 2026 <strong>HumanisticApps</strong> · KAREYA (<code>com.aistudio.kareya.xrtmql</code>) · <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a></div>
+      <div id="footer-note-tr" class="disclaimer-note">Not: Bu sayfa operasyonel şablon olarak hazırlanmıştır; ticari yayın öncesi yetkili bir hukuk danışmanına nihai inceletme yapılması önerilir.</div>
+      <div id="footer-note-en" class="disclaimer-note hidden">Note: This page is provided as an operational compliance template; final review by qualified legal counsel is recommended prior to commercial launch.</div>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'tr';
+      document.getElementById('content-tr').classList.toggle('hidden', isEn);
+      document.getElementById('content-en').classList.toggle('hidden', !isEn);
+      document.getElementById('footer-note-tr').classList.toggle('hidden', isEn);
+      document.getElementById('footer-note-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-tr').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      try { localStorage.setItem('kareya_policy_lang', isEn ? 'en' : 'tr'); } catch (_) {}
+    }
+
+    (function init() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      const hash = window.location.hash || '';
+      if (urlLang === 'en' || hash.startsWith('#en-')) {
+        setLang('en');
+      } else if (urlLang === 'tr' || hash.startsWith('#tr-')) {
+        setLang('tr');
+      } else {
+        try {
+          const saved = localStorage.getItem('kareya_policy_lang');
+          if (saved === 'en') setLang('en');
+          else if (!saved && (navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+        } catch (_) {}
+      }
+    })();
+  </script>
+</body>
+</html>
