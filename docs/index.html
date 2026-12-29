@@ -696,8 +696,6 @@
 
     <footer>
       <div>© 2026 <strong>HumanisticApps</strong> · KAREYA (<code>com.aistudio.kareya.xrtmql</code>) · <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a></div>
-      <div id="footer-note-tr" class="disclaimer-note">Not: Bu sayfa operasyonel şablon olarak hazırlanmıştır; ticari yayın öncesi yetkili bir hukuk danışmanına nihai inceletme yapılması önerilir.</div>
-      <div id="footer-note-en" class="disclaimer-note hidden">Note: This page is provided as an operational compliance template; final review by qualified legal counsel is recommended prior to commercial launch.</div>
     </footer>
   </main>
 
@@ -707,8 +705,6 @@
       document.documentElement.lang = isEn ? 'en' : 'tr';
       document.getElementById('content-tr').classList.toggle('hidden', isEn);
       document.getElementById('content-en').classList.toggle('hidden', !isEn);
-      document.getElementById('footer-note-tr').classList.toggle('hidden', isEn);
-      document.getElementById('footer-note-en').classList.toggle('hidden', !isEn);
       document.getElementById('btn-tr').classList.toggle('active', !isEn);
       document.getElementById('btn-en').classList.toggle('active', isEn);
       try { localStorage.setItem('kareya_policy_lang', isEn ? 'en' : 'tr'); } catch (_) {}
