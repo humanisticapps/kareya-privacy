@@ -298,7 +298,7 @@
     <!-- ==================== TURKISH VERSION ==================== -->
     <article id="content-tr" lang="tr">
       <section class="hero">
-        <span class="eyebrow">Yasal Bilgilendirme · Sürüm 2026-v1.1</span>
+        <span class="eyebrow">Yasal Bilgilendirme · Sürüm 2026-v1.3</span>
         <h1>Gizlilik Politikası, KVKK/GDPR Aydınlatma Metni ve Kullanım Koşulları</h1>
         <p>
           Bu sayfa, <strong>HumanisticApps</strong> tarafından geliştirilen ve işletilen <strong>KAREYA</strong> mobil uygulamasını
@@ -320,7 +320,7 @@
           </div>
           <div class="meta-item">
             <span class="meta-label">Yürürlük / Güncelleme</span>
-            <strong>29 Aralık 2026</strong>
+            <strong>31 Aralık 2026</strong>
           </div>
         </div>
       </section>
@@ -338,11 +338,11 @@
       </nav>
 
       <section id="tr-modes" class="card">
-        <h2>1. İki Modlu Mimari ve Fotoğrafların İşlenmesi</h2>
-        <p>KAREYA, kullanıcı kontrolü ve gizliliği önceliklendiren iki ayrı çalışma modu sunar:</p>
+        <h2>1. Stüdyo Akışı, Uygulama Turu ve Fotoğrafların İşlenmesi</h2>
+        <p>KAREYA, kullanıcı kontrolü ve gizliliği önceliklendiren tek ana stüdyo akışı ve isteğe bağlı ücretsiz bir Uygulama Turu sunar:</p>
         <ul>
-          <li><strong>Öğretici POC Modu (Yerel &amp; Ücretsiz):</strong> Seçtiğiniz referans fotoğraflar yalnızca cihazınızın belleğinde yerel şablonlarla işlenir. Hiçbir fotoğraf sunucularımıza veya üçüncü taraf yapay zekâ servislerine yüklenmez. Bu modda hesap girişi veya ödeme gerekmez.</li>
-          <li><strong>Canlı AI Modu (Google Gemini Cloud AI):</strong> Kullanıcı kendi açık rızasıyla Canlı AI modunu seçip görsel üretimini başlattığında, seçilen referans fotoğraflar yalnızca talep edilen 1K önizleme ve (satın alma sonrası) 2K baskı kalitesindeki konsept görselleri üretmek amacıyla Google Cloud / Firebase AI Logic altyapısına geçici olarak aktarılır.</li>
+          <li><strong>Uygulama Turu (Yerel Örnek &amp; Ücretsiz):</strong> İlk açılış rehberi, Ayarlar veya isteğe bağlı ana ekran butonuyla başlatılabilen Uygulama Turu’nda <strong>yalnızca uygulama içine yerleştirilmiş telifsiz örnek görseller</strong> kullanılır. Cihaz galerinizden hiçbir fotoğraf alınmaz, işlenmez veya sunuculara aktarılmaz. Hesap girişi veya ücret gerekmez.</li>
+          <li><strong>AI Stüdyo (Google Cloud / Gemini AI):</strong> Kullanıcı kendi açık rızasıyla gerçek çekim oluşturmayı başlattığında, seçilen referans fotoğraflar yalnızca talep edilen 1K önizleme ve (satın alma sonrası) 2K baskı kalitesindeki konsept görselleri üretmek amacıyla Google Cloud / Firebase AI Logic altyapısına geçici olarak aktarılır.</li>
         </ul>
         <p><strong>Sunucularımızda Fotoğraf Arşivleme Yoktur:</strong> HumanisticApps, yüklediğiniz referans fotoğrafları veya üretilen stüdyo çıktılarınızı kendi veritabanlarında veya bulut depolama alanlarında arşivlemez, satmaz, kiralamaz veya üçüncü kişilerle paylaşmaz. Üretilen albümleriniz yalnızca kendi cihazınızda yerel olarak saklanır.</p>
       </section>
@@ -360,7 +360,7 @@
           <tbody>
             <tr>
               <td>Referans fotoğraflar &amp; metin istemi (prompt)</td>
-              <td>POC: Yalnızca cihaz içi.<br>Canlı AI: Üretim anında geçici olarak Firebase AI Logic (Google Cloud).</td>
+              <td>Uygulama Turu: Yalnızca yerleşik telifsiz örnek görseller (kullanıcı fotoğrafı alınmaz).<br>AI Stüdyo: Üretim anında geçici olarak Firebase AI Logic (Google Cloud).</td>
               <td>Kullanıcının talep ettiği stüdyo konsept görsellerini oluşturmak.</td>
             </tr>
             <tr>
@@ -370,12 +370,12 @@
             </tr>
             <tr>
               <td>Google Hesap Bilgileri (UID, ad, e-posta)</td>
-              <td>Firebase Authentication (yalnızca Canlı AI modunda Google ile giriş yapıldığında).</td>
+              <td>Firebase Authentication (yalnızca AI Stüdyo’da Google ile giriş yapıldığında).</td>
               <td>Kimlik doğrulama ve açık rıza kayıtlarının kullanıcı hesabıyla ilişkilendirilmesi.</td>
             </tr>
             <tr>
               <td>Fotoğrafsız Açık Rıza Denetim Kaydı</td>
-              <td>POC: Yalnızca cihaz içi Room veritabanı.<br>Canlı AI: Google Cloud Firestore (salt eklenebilir/değiştirilemez).</td>
+              <td>Uygulama Turu: Yalnızca cihaz içi Room veritabanı.<br>AI Stüdyo: Google Cloud Firestore (salt eklenebilir/değiştirilemez).</td>
               <td>KVKK/GDPR ispat yükümlülüğü (politika sürümü, dil, onay kutucukları, SHA-256 metin özeti, UTC offset ve IANA saat dilimi kimliği; <strong>fotoğraf içermez</strong>).</td>
             </tr>
             <tr>
@@ -395,7 +395,7 @@
       <section id="tr-ai" class="card">
         <h2>3. Yapay Zekâ Sağlayıcısı, Eğitim Politikası ve Yurt Dışı Aktarım</h2>
         <p>
-          Canlı AI modunda görsel sentezi, Google LLC tarafından sağlanan <strong>Firebase AI Logic</strong> ve ücretli katman (Google Cloud / Blaze)
+          AI Stüdyo’da görsel sentezi, Google LLC tarafından sağlanan <strong>Firebase AI Logic</strong> ve ücretli katman (Google Cloud / Blaze)
           kapsamındaki Gemini görsel modelleri aracılığıyla gerçekleştirilir.
         </p>
         <ul>
@@ -411,7 +411,7 @@
         <h3>4.1. 6698 Sayılı KVKK (Türkiye)</h3>
         <p>
           Kişisel verileriniz; Kanun’un 5. ve 6. maddeleri kapsamında <strong>açık rızanıza</strong>, sözleşmenin kurulması/ifasına ve hukuki yükümlülüklerin
-          yerine getirilmesine dayanılarak işlenir. Canlı AI modundaki görsel üretiminin doğası gereği, fotoğraflarınız yurt dışında bulunan Google Cloud
+          yerine getirilmesine dayanılarak işlenir. AI Stüdyo’daki görsel üretiminin doğası gereği, fotoğraflarınız yurt dışında bulunan Google Cloud
           sunucularına <strong>KVKK m. 9 kapsamında verdiğiniz açık rıza</strong> ile yalnızca işlem süresince geçici olarak aktarılır.
         </p>
         <p>
@@ -452,9 +452,9 @@
       <section id="tr-billing" class="card">
         <h2>6. Google Play Faturalandırma, Fiyatlandırma ve İadeler</h2>
         <p>
-          Öğretici POC modu tamamen ücretsizdir ve herhangi bir ödeme alınmaz. Canlı AI modundaki baskı profili paketleri
+          Uygulama Turu tamamen ücretsizdir ve herhangi bir ödeme alınmaz. AI Stüdyo çekimlerindeki baskı profili paketleri
           (<code>kareya_print_10x15</code>, <code>kareya_print_13x18</code>, <code>kareya_print_20x30</code>, <code>kareya_digital_4k</code>)
-          yalnızca <strong>Google Play Faturalandırma (Play Billing Library v9.2.1)</strong> üzerinden tek seferlik tüketilebilir ürün (INAPP) olarak sunulur.
+          yalnızca <strong>Google Play Faturalandırma</strong> üzerinden tek seferlik tüketilebilir ürün (INAPP) olarak sunulur.
         </p>
         <ul>
           <li>Kredi kartı, banka hesabı veya fatura adresiniz gibi finansal bilgiler Google tarafından işlenir; <strong>HumanisticApps bu bilgilere erişmez ve saklamaz</strong>.</li>
@@ -468,6 +468,7 @@
         <ul>
           <li><strong>Fotoğraf Seçimi (Zero-Permission Android Photo Picker):</strong> Uygulama geniş galeri/depolama izinleri (<code>READ_MEDIA_IMAGES</code> vb.) istemez. Yalnızca dokunarak seçtiğiniz fotoğraflara tek seferlik erişir.</li>
           <li><code>INTERNET</code>: Canlı Gemini AI sentezi, Google ile giriş, Firestore rıza günlüğü ve Google Play ödeme işlemleri için.</li>
+          <li><code>ACCESS_NETWORK_STATE</code>: İşlem başlatmadan önce cihazda aktif internet bağlantısı olup olmadığını kontrol etmek için (konum veya ağ geçmişi toplanmaz).</li>
           <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_DATA_SYNC</code>: Kullanıcı bir görsel üretimi başlattığında başka bir uygulamaya geçse bile üretimin kesintisiz tamamlanması için.</li>
           <li><code>POST_NOTIFICATIONS</code> (isteğe bağlı, Android 13+): Arka plandaki görsel üretiminin ilerleme bildirimini göstermek için.</li>
           <li><code>com.android.vending.BILLING</code>: Google Play uygulama içi satın alma işlemleri için.</li>
@@ -500,7 +501,7 @@
     <!-- ==================== ENGLISH VERSION ==================== -->
     <article id="content-en" lang="en" class="hidden">
       <section class="hero">
-        <span class="eyebrow">Legal Notice · Version 2026-v1.1</span>
+        <span class="eyebrow">Legal Notice · Version 2026-v1.3</span>
         <h1>Privacy Policy, GDPR/KVKK/US Disclosures &amp; Terms of Use</h1>
         <p>
           This page transparently explains how <strong>HumanisticApps</strong> collects, processes, protects, and deletes personal data
@@ -522,7 +523,7 @@
           </div>
           <div class="meta-item">
             <span class="meta-label">Effective / Updated</span>
-            <strong>December 29, 2026</strong>
+            <strong>December 31, 2026</strong>
           </div>
         </div>
       </section>
@@ -540,11 +541,11 @@
       </nav>
 
       <section id="en-modes" class="card">
-        <h2>1. Dual-Mode Architecture &amp; How Photos Are Handled</h2>
-        <p>KAREYA provides two distinct operating modes designed around user control and privacy:</p>
+        <h2>1. Studio Flow, App Tour &amp; How Photos Are Handled</h2>
+        <p>KAREYA provides one streamlined Studio flow plus an optional, free App Tour built around privacy and clarity:</p>
         <ul>
-          <li><strong>Tutorial POC Mode (Local &amp; Free):</strong> Reference photos you choose are processed strictly on your device using local studio templates. No photos are uploaded to our servers or third-party AI services. No sign-in or payment is required.</li>
-          <li><strong>Live AI Mode (Google Gemini Cloud AI):</strong> Only after you grant explicit consent and tap generate, your selected reference photos are temporarily transmitted to Google Cloud / Firebase AI Logic strictly to synthesize your requested 1K previews and (after purchase) 2K print-ready masters.</li>
+          <li><strong>App Tour (Local Samples &amp; Free):</strong> Accessible from the first-launch welcome guide, Settings, or the optional Home button, the App Tour uses <strong>exclusively bundled royalty-free sample images</strong>. Your device gallery is never read, and zero user photos are processed or uploaded to any server. No sign-in or payment is required.</li>
+          <li><strong>AI Studio (Google Cloud / Gemini AI):</strong> Only after you grant explicit consent and tap generate, your selected reference photos are temporarily transmitted to Google Cloud / Firebase AI Logic strictly to synthesize your requested 1K previews and (after purchase) 2K print-ready masters.</li>
         </ul>
         <p><strong>Zero Photo Archival on Our Servers:</strong> HumanisticApps does not store, archive, sell, rent, or redistribute your uploaded reference photos or generated studio images on developer servers. Downloaded albums remain strictly on your device.</p>
       </section>
@@ -562,7 +563,7 @@
           <tbody>
             <tr>
               <td>Reference photos &amp; concept prompt</td>
-              <td>POC: On-device only.<br>Live AI: Transiently sent to Firebase AI Logic (Google Cloud) during generation.</td>
+              <td>App Tour: Bundled royalty-free sample images only (no user photos accessed).<br>AI Studio: Transiently sent to Firebase AI Logic (Google Cloud) during generation.</td>
               <td>Synthesizing the studio concept images requested by the user.</td>
             </tr>
             <tr>
@@ -572,12 +573,12 @@
             </tr>
             <tr>
               <td>Google Account info (UID, display name, email)</td>
-              <td>Firebase Authentication (only when signing in for Live AI mode).</td>
+              <td>Firebase Authentication (only when signing in for AI Studio).</td>
               <td>Authenticating the user and associating consent records with the account.</td>
             </tr>
             <tr>
               <td>Photo-Free Consent Audit Log</td>
-              <td>POC: On-device Room database.<br>Live AI: Cloud Firestore (append-only / immutable).</td>
+              <td>App Tour: On-device Room database.<br>AI Studio: Cloud Firestore (append-only / immutable).</td>
               <td>Legal compliance proof (policy version, locale, consent flags, SHA-256 hash of legal text, UTC offset, and IANA timezone ID; <strong>contains zero photos</strong>).</td>
             </tr>
             <tr>
@@ -597,7 +598,7 @@
       <section id="en-ai" class="card">
         <h2>3. Cloud AI Provider, Non-Training Policy &amp; Cross-Border Transfers</h2>
         <p>
-          In Live AI mode, image generation is powered by <strong>Firebase AI Logic</strong> and paid-tier Gemini image models
+          In AI Studio, image generation is powered by <strong>Firebase AI Logic</strong> and paid-tier Gemini image models
           operated by Google LLC under Google Cloud (Blaze) billing terms.
         </p>
         <ul>
@@ -619,7 +620,7 @@
         <h3>4.2. Turkish Data Protection Law (KVKK Law No. 6698)</h3>
         <p>
           Processing is grounded in Articles 5, 6, and explicit consent under Article 9 for temporary cross-border transmission to Google Cloud servers
-          in Live AI mode. You may exercise your Article 11 rights by emailing <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a>.
+          in AI Studio. You may exercise your Article 11 rights by emailing <a href="mailto:oyuncu.dunyasi.oyun@gmail.com">oyuncu.dunyasi.oyun@gmail.com</a>.
         </p>
         <h3>4.3. US State Privacy &amp; Biometric Laws (CCPA/CPRA, VCDPA, BIPA Notice)</h3>
         <p>
@@ -649,9 +650,9 @@
       <section id="en-billing" class="card">
         <h2>6. Google Play Billing, Pricing &amp; Refunds</h2>
         <p>
-          Tutorial POC mode is completely free with zero charges. In Live AI mode, print-profile packs
+          App Tour is completely free with zero charges. For AI Studio shoots, print-profile packs
           (<code>kareya_print_10x15</code>, <code>kareya_print_13x18</code>, <code>kareya_print_20x30</code>, <code>kareya_digital_4k</code>)
-          are sold exclusively as one-time consumable in-app products (INAPP) through <strong>Google Play Billing (v9.2.1)</strong>.
+          are sold exclusively as one-time consumable in-app products (INAPP) through <strong>Google Play Billing</strong>.
         </p>
         <ul>
           <li>Credit card, bank account, and payment details are processed solely by Google; <strong>HumanisticApps never receives or stores them</strong>.</li>
@@ -665,6 +666,7 @@
         <ul>
           <li><strong>Android Photo Picker (Zero Broad Storage Permissions):</strong> KAREYA does not request <code>READ_MEDIA_IMAGES</code> or broad storage permissions; it only receives one-time access to photos you explicitly pick.</li>
           <li><code>INTERNET</code>: Used for Live Gemini AI synthesis, Google Sign-In, Firestore consent logs, and Google Play Billing.</li>
+          <li><code>ACCESS_NETWORK_STATE</code>: Checks whether the device has an active internet connection before starting cloud or billing actions (no location or network history is collected).</li>
           <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_DATA_SYNC</code>: Strictly used so user-initiated image generation finishes reliably if the user switches apps.</li>
           <li><code>POST_NOTIFICATIONS</code> (optional, Android 13+): Displays progress notifications for active background generation.</li>
           <li><code>com.android.vending.BILLING</code>: Processes Google Play in-app purchases.</li>
@@ -722,7 +724,7 @@
         try {
           const saved = localStorage.getItem('kareya_policy_lang');
           if (saved === 'en') setLang('en');
-          else if (!saved && (navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+          else if (!saved && !(navigator.language || '').toLowerCase().startsWith('tr')) setLang('en');
         } catch (_) {}
       }
     })();
